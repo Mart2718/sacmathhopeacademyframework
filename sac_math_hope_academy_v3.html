@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAC Math Hope Academy — The Full Vision</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5f5f3;padding:24px;color:#1a1a18}
+.wrap{max-width:860px;margin:0 auto;position:relative}
+.hdr-title{font-size:15px;font-weight:500;color:#1a1a18;margin-bottom:3px}
+.version{font-size:10px;color:#73726c;text-align:right;margin-bottom:6px}
+.hdr-purpose{font-size:12px;color:#73726c;line-height:1.6;margin-bottom:14px;padding:10px 14px;border-left:2px solid #1D9E75;background:#f0efea;border-radius:0 8px 8px 0}
+.hope-quotes{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:14px}
+.quote-card{border-radius:8px;padding:9px 12px;background:#EEEDFE;border:0.5px solid #AFA9EC}
+.quote-text{font-size:11px;color:#26215C;line-height:1.5;font-style:italic}
+.section-label{font-size:10px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:#73726c;margin-bottom:7px}
+.layer-outer{border:1.5px dashed;border-radius:16px;padding:12px;position:relative}
+.layer-tag{display:inline-block;font-size:10px;font-weight:500;padding:2px 8px;border-radius:12px;margin-bottom:8px}
+.tag-sausd{background:#F1EFE8;color:#444441;border:0.5px solid #B4B2A9}
+.tag-campus{background:#E6F1FB;color:#042C53;border:0.5px solid #85B7EB}
+.tag-academy{background:#E1F5EE;color:#04342C;border:0.5px solid #5DCAA5}
+.partners-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.partner{border-radius:6px;padding:5px 9px;font-size:11px;font-weight:500;border:0.5px solid;cursor:pointer;transition:opacity .15s}
+.partner:hover{opacity:.8}
+.p-gray{background:#f0efea;border-color:rgba(0,0,0,.15);color:#1a1a18}
+.p-blue{background:#E6F1FB;border-color:#85B7EB;color:#042C53}
+.p-teal{background:#E1F5EE;border-color:#5DCAA5;color:#04342C}
+.sce-note{font-size:10px;color:#042C53;background:#E6F1FB;border:0.5px solid #85B7EB;border-radius:6px;padding:4px 8px;margin-top:6px;line-height:1.4}
+.academy-inner{border-radius:10px;border:1px solid #1D9E75;padding:12px;background:#fff}
+.hub-row{display:flex;gap:8px;align-items:stretch}
+.hub{flex:0 0 auto;width:130px;border-radius:8px;padding:11px 10px;background:#E1F5EE;border:1px solid #1D9E75;text-align:center;cursor:pointer;transition:opacity .15s}
+.hub:hover{opacity:.82}
+.hub-icon{font-size:16px;margin-bottom:4px}
+.hub-title{font-size:12px;font-weight:500;color:#04342C;margin-bottom:2px}
+.hub-sub{font-size:10px;color:#085041;line-height:1.35}
+.hub-arrow{display:flex;align-items:center;color:#73726c;font-size:13px;padding:0 2px;flex-shrink:0}
+.tools-grid{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tool-card{border-radius:8px;padding:9px 11px;border:0.5px solid;cursor:pointer;transition:opacity .15s}
+.tool-card:hover{opacity:.82}
+.tc-purple{background:#EEEDFE;border-color:#AFA9EC}
+.tc-purple .tc-title,.tc-purple .tc-sub{color:#26215C}
+.tc-amber{background:#FAEEDA;border-color:#EF9F27}
+.tc-amber .tc-title,.tc-amber .tc-sub{color:#412402}
+.tc-blue{background:#E6F1FB;border-color:#85B7EB}
+.tc-blue .tc-title,.tc-blue .tc-sub{color:#042C53}
+.tc-coral{background:#FAECE7;border-color:#F0997B}
+.tc-coral .tc-title,.tc-coral .tc-sub{color:#4A1B0C}
+.tc-title{font-size:11px;font-weight:500;margin-bottom:2px}
+.tc-sub{font-size:10px;opacity:.75;line-height:1.3}
+.diagnostic-bar{border-radius:8px;padding:9px 12px;background:#EEEDFE;border:0.5px solid #AFA9EC;display:flex;align-items:center;gap:10px;margin-bottom:8px;cursor:pointer;transition:opacity .15s}
+.diagnostic-bar:hover{opacity:.82}
+.diag-badge{font-size:10px;font-weight:500;background:#534AB7;color:#EEEDFE;border-radius:12px;padding:2px 8px;white-space:nowrap;flex-shrink:0}
+.diag-text{font-size:11px;color:#26215C;line-height:1.4}
+.faculty-foundation{border-radius:12px;padding:12px 14px;background:#FAEEDA;border:1.5px solid #EF9F27;margin-top:10px}
+.faculty-header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.faculty-badge{font-size:11px;font-weight:500;color:#412402;background:#EF9F27;border-radius:20px;padding:2px 10px}
+.faculty-desc{font-size:11px;color:#633806;line-height:1.5;margin-bottom:8px}
+.faculty-work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.fw{border-radius:8px;padding:8px 10px;background:#fff;border:0.5px solid rgba(0,0,0,.1);cursor:pointer;transition:opacity .15s}
+.fw:hover{opacity:.82}
+.fw-title{font-size:11px;font-weight:500;color:#1a1a18;margin-bottom:2px}
+.fw-sub{font-size:10px;color:#73726c;line-height:1.3}
+.hope-pillars{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:10px}
+.pillar{border-radius:8px;padding:9px 11px;text-align:center;border:0.5px solid rgba(0,0,0,.1);background:#fff}
+.pillar-icon{font-size:15px;margin-bottom:3px}
+.pillar-title{font-size:11px;font-weight:500;color:#1a1a18}
+.pillar-sub{font-size:10px;color:#73726c;margin-top:1px;line-height:1.3}
+.modal-overlay{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.45);z-index:100;align-items:flex-start;justify-content:center;padding-top:60px}
+.modal-overlay.open{display:flex}
+.modal{background:#fff;border:0.5px solid rgba(0,0,0,.12);border-radius:12px;padding:15px 17px;max-width:320px;width:90%;position:relative}
+.modal-close{position:absolute;top:9px;right:11px;cursor:pointer;font-size:13px;color:#73726c;background:none;border:none}
+.modal-title{font-size:13px;font-weight:500;color:#1a1a18;margin-bottom:5px}
+.modal-body{font-size:11px;color:#73726c;line-height:1.6}
+.pill-row{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+.pill{font-size:10px;padding:2px 7px;border-radius:12px;background:#f0efea;border:0.5px solid rgba(0,0,0,.1);color:#73726c}
+.footer{text-align:center;font-size:11px;color:#b4b2a9;margin-top:16px;padding-top:12px;border-top:0.5px solid rgba(0,0,0,.08)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="version">SAC Math Hope Academy · v3 — with faculty foundation</div>
+<div class="hdr-title" style="margin-bottom:6px">SAC Math Hope Academy — The Full Vision</div>
+
+<div class="hdr-purpose">
+  <strong style="color:#1a1a18">The purpose:</strong> Every student who walks through our doors arrives with a dream and a destination. Our role is to <em>see them</em>, meet them where they are, and surround them with the pathways, the people, and the belief that says: the future you're reaching for is possible — and you don't have to find the way there alone. <em>Because when students can see the path and believe they can walk it — they do.</em>
+</div>
+
+<div class="section-label">The hope framework — what this academy produces</div>
+<div class="hope-quotes">
+  <div class="quote-card"><div class="quote-text">"Hope is not just something students have. It is something classrooms — and institutions — produce or erode."</div></div>
+  <div class="quote-card"><div class="quote-text">"We often borrow hope from our surroundings before we can fully generate it ourselves."</div></div>
+  <div class="quote-card"><div class="quote-text">"Hope is the belief the future can be better because of our actions — not optimism that things will work out."</div></div>
+  <div class="quote-card"><div class="quote-text">"There is more than one way to succeed. You do not have to find it alone."</div></div>
+</div>
+
+<div class="section-label">The ecosystem — three concentric layers</div>
+
+<div class="layer-outer" style="border-color:#B4B2A9;margin-bottom:8px">
+  <span class="layer-tag tag-sausd">Community pipeline — Santa Ana Unified School District</span>
+  <div class="partners-row">
+    <div class="partner p-gray" onclick="openModal('sausd')">SAUSD math teachers</div>
+    <div class="partner p-gray" onclick="openModal('sausd')">High school math admins</div>
+    <div class="partner p-gray" onclick="openModal('sausd')">Shared language + standards</div>
+    <div class="partner p-gray" onclick="openModal('sausd')">Early onboarding pipeline</div>
+  </div>
+
+  <div class="layer-outer" style="border-color:#85B7EB;margin-bottom:8px">
+    <span class="layer-tag tag-campus">Campus wraparound — student support partners</span>
+    <div class="partners-row">
+      <div class="partner p-blue" onclick="openModal('counseling')">Counseling</div>
+      <div class="partner p-blue" onclick="openModal('counseling')">Assessment center</div>
+      <div class="partner p-blue" onclick="openModal('counseling')">Career center</div>
+      <div class="partner p-blue" onclick="openModal('counseling')">Transfer center</div>
+      <div class="partner p-blue" onclick="openModal('counseling')">Student support services</div>
+      <div class="partner p-teal" onclick="openModal('sce')">School of Continuing Education</div>
+    </div>
+    <div class="sce-note">&#x2197; Non-credit pathway: SCE students connect to the academy at any point — the diagnostic meets them where they are.</div>
+
+    <div class="layer-outer" style="border-color:#1D9E75;margin-top:8px">
+      <span class="layer-tag tag-academy">SAC Math Hope Academy — virtual + physical space</span>
+
+      <div class="diagnostic-bar" onclick="openModal('diagnostic')">
+        <span class="diag-badge">Entry point — linchpin</span>
+        <span class="diag-text">Universal adaptive diagnostic &#x2192; asset-based proficiency profile &#x2192; every student is <em>seen</em> from day one</span>
+      </div>
+
+      <div class="academy-inner">
+        <div class="hub-row">
+          <div class="hub" onclick="openModal('mathcenter')">
+            <div class="hub-icon">&#x2764;&#xFE0F;</div>
+            <div class="hub-title">Math Center</div>
+            <div class="hub-sub">The heartbeat — physical hub of human connection</div>
+          </div>
+          <div class="hub-arrow">&#x2192;</div>
+          <div class="tools-grid">
+            <div class="tool-card tc-amber" onclick="openModal('bootcamp')">
+              <div class="tc-title">&#x26A1; Pre-semester boot camps</div>
+              <div class="tc-sub">Diagnostic-driven skill workouts before semester</div>
+            </div>
+            <div class="tool-card tc-blue" onclick="openModal('jit')">
+              <div class="tc-title">&#x1F3AF; Just-in-time preskills</div>
+              <div class="tc-sub">Chapter-by-chapter assignments matched to profile</div>
+            </div>
+            <div class="tool-card tc-coral" onclick="openModal('resources')">
+              <div class="tc-title">&#x1F4DA; In-course resource hub</div>
+              <div class="tc-sub">FAQs, videos, web apps — always know where to go</div>
+            </div>
+            <div class="tool-card tc-purple" onclick="openModal('remediation')">
+              <div class="tc-title">&#x1F4C8; Adaptive remediation</div>
+              <div class="tc-sub">Interactive practice · explanations · progress to L4</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="faculty-foundation">
+  <div class="faculty-header">
+    <span class="faculty-badge">Foundation — SAC Math Faculty</span>
+  </div>
+  <div class="faculty-desc">This is not a new initiative imposed on our department. <strong style="color:#412402">This is the work we have already been doing — finally given a home, a name, and the infrastructure to scale it.</strong> Our faculty have been building this culture for years. The Math Hope Academy honors that work and makes it visible, sustainable, and available to every student at SAC.</div>
+  <div class="faculty-work-grid">
+    <div class="fw" onclick="openModal('peer-coach')"><div class="fw-title">Peer Coach program</div><div class="fw-sub">Embedded coaches in 20 transfer-level math classes</div></div>
+    <div class="fw" onclick="openModal('ltm')"><div class="fw-title">Leading from the Middle</div><div class="fw-sub">First-year male students of color — belonging + leadership</div></div>
+    <div class="fw" onclick="openModal('humanizing')"><div class="fw-title">Humanizing frameworks</div><div class="fw-sub">4-dimension HSC model · equity-centered course design</div></div>
+    <div class="fw" onclick="openModal('ai-pd')"><div class="fw-title">AI + faculty development</div><div class="fw-sub">Workshops on AI integration · humanizing pedagogy</div></div>
+    <div class="fw" onclick="openModal('course-design')"><div class="fw-title">AB 1705 course redesign</div><div class="fw-sub">Innovative precalculus · diagnostic-driven · adaptive support</div></div>
+    <div class="fw" onclick="openModal('culture')"><div class="fw-title">Culture of belonging</div><div class="fw-sub">Hope · warm demander · asset-based teaching philosophy</div></div>
+  </div>
+</div>
+
+<div class="section-label" style="margin-top:12px">What the academy builds in every student</div>
+<div class="hope-pillars">
+  <div class="pillar"><div class="pillar-icon">&#x1F5FA;</div><div class="pillar-title">Pathways</div><div class="pillar-sub">I can see a way forward from where I am</div></div>
+  <div class="pillar"><div class="pillar-icon">&#x1F4AA;</div><div class="pillar-title">Agency</div><div class="pillar-sub">I have the capacity to walk that path</div></div>
+  <div class="pillar"><div class="pillar-icon">&#x1F91D;</div><div class="pillar-title">Belonging</div><div class="pillar-sub">I don't have to find the way there alone</div></div>
+</div>
+
+<div class="footer">SAC Math Hope Academy · Santa Ana College · Built with Claude</div>
+
+<div class="modal-overlay" id="modal" onclick="closeModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">&#x2715;</button>
+    <div class="modal-title" id="modal-title"></div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="pill-row" id="modal-pills"></div>
+  </div>
+</div>
+</div>
+
+<script>
+const cards={
+  diagnostic:{title:"Universal adaptive diagnostic — the linchpin",body:"Every student takes this diagnostic when they arrive at SAC, regardless of major or pathway. It's adaptive and produces an asset-based proficiency profile across all math domains. This is how the academy sees each student — not to sort them, but to show them what they already carry and where the path forward begins.",pills:["All students · all majors","Asset-based · not deficit-framed","Major-aware adaptive branching","Undecided students fully supported","Drives all downstream support"]},
+  mathcenter:{title:"The Math Center — heartbeat of the academy",body:"The physical Math Center becomes the living heart of the Hope Academy. It's where the human connection happens — where students walk in, feel the culture, work alongside peers and tutors, and borrow hope from a space built for them. The virtual academy radiates outward from this physical hub.",pills:["Physical hub of the virtual academy","Human connection + peer learning","Tutoring · drop-in · faculty presence","Culture of belonging lives here","Where hope is borrowed and built"]},
+  bootcamp:{title:"Pre-semester boot camps",body:"Before the semester starts, students can opt into diagnostic-driven skill workouts. They work on their specific growth areas, not generic review. Boot camps are voluntary but encouraged, especially for students entering transfer-level math for the first time. They also build community before classes begin.",pills:["Optional but encouraged","Diagnostic-driven content","Offered before each semester","Builds early community + belonging","AB 1705 alignment support"]},
+  jit:{title:"Just-in-time preskill assignments",body:"Every math course declares the preskills needed per chapter. The system matches each student's diagnostic profile to those needs and automatically surfaces targeted assignments. Students see exactly what to work on before each chapter — not a generic list, but their specific gaps.",pills:["Course-specific by chapter","Profile-to-preskill auto-matching","Only assigns what student needs","Persists across courses + semesters","Faculty leads maintain course preskills"]},
+  resources:{title:"In-course resource hub",body:"When students get stuck on course content, they know exactly where to go. Every math course has a curated resource hub: FAQs by topic, explanation videos, interactive web apps, worked examples, and faculty materials. No more guessing where to find help.",pills:["Organized by course + topic","FAQs · videos · web apps","Worked examples + faculty materials","Every math class at SAC covered","Eliminates 'I don't know where to go'"]},
+  remediation:{title:"Adaptive remediation practice",body:"Interactive practice tied to the student's diagnostic profile. For each growth area (Level 1-3), problems adapt to the student's level. Claude generates explanations on demand, videos are embedded when available. Goal: reach Level 4 before that skill appears in their course.",pills:["Adaptive branching within session","Claude explanations on demand","Embedded video support","Goal: Level 4 proficiency","Progress feeds back to profile"]},
+  counseling:{title:"Campus wraparound partners",body:"Counselors, the assessment center, career center, transfer center, and student support services all plug into the academy. The diagnostic gives counselors something transformative — a student walks in with an actual proficiency profile, turning advising into a real conversation about pathways and goals.",pills:["Counseling · assessment center","Career center · transfer center","Student support services","Diagnostic profile informs advising","Whole-student approach"]},
+  sce:{title:"SAC School of Continuing Education",body:"The School of Continuing Education serves students on non-credit pathways building foundational skills before transitioning to credit math courses. The diagnostic is available to SCE students too — giving them an asset-based profile and access to academy support as they move toward credit math. No student falls through the gap.",pills:["Non-credit to credit bridge","Diagnostic available at any point","Academy access for SCE students","Seamless transition support","No gap between pathways"]},
+  sausd:{title:"Santa Ana Unified School District",body:"The SAUSD relationship makes the academy proactive instead of reactive. When SAC and SAUSD math educators share a common language around proficiency, students don't start from scratch when they arrive. High school teachers point students toward the academy before enrollment. District math admins become partners in the pipeline.",pills:["Shared language + proficiency vocab","Early onboarding before enrollment","HS teachers as academy partners","District math admins in the loop","Seamless K-14 math pipeline"]},
+  'peer-coach':{title:"Peer Coach program",body:"Embedded coaches placed inside 20 transfer-level math classes at SAC. Peer coaches provide real-time support, connection, and belonging — a student who looks like you, has been where you are, and knows the way through. This program is already doing the work the academy is built on.",pills:["20 transfer-level math classes","Near-peer support model","Belonging + academic support","Already proven at SAC","Core of the academy culture"]},
+  ltm:{title:"Leading from the Middle Academy",body:"A faculty-led initiative focused on first-year male students of color — one of the most at-risk populations in community college math. The program builds leadership identity, belonging, and academic confidence alongside mathematical skills. This is hope pedagogy in action.",pills:["First-year male students of color","Leadership + belonging focus","Hope · identity · confidence","Faculty-led initiative","Proven equity intervention"]},
+  humanizing:{title:"Humanizing mathematics frameworks",body:"SAC math faculty have developed and applied a 4-dimension humanizing framework — Emotional, Moral, Social, and Intellectual — drawing on Francis Su, Gutiérrez, Duncan-Andrade, Freire, and others. This is the pedagogical foundation the academy is built on.",pills:["4-dimension HSC framework","Gutiérrez · Su · Duncan-Andrade","Equity-centered course design","Critical hope pedagogy","Already embedded in courses"]},
+  'ai-pd':{title:"AI integration + faculty development",body:"SAC math faculty have led workshops on AI integration and humanizing pedagogy — staying at the frontier of both technology and equity. The diagnostic tools, adaptive remediation, and resource hubs of the academy are the natural extension of this work into a college-wide infrastructure.",pills:["Faculty-led AI workshops","Humanizing + technology together","Frontier of equity + innovation","Shared across departments","Academy builds on this expertise"]},
+  'course-design':{title:"AB 1705 course redesign",body:"In direct response to AB 1705, SAC math faculty have been redesigning precalculus with a two-phase diagnostic and adaptive support framework, nine content buckets, and just-in-time remediation. This course redesign is the proof of concept for the entire Math Hope Academy model.",pills:["AB 1705 compliance + innovation","Math 172 precalculus redesign","Diagnostic-driven + adaptive","Nine content buckets","Proof of concept for the academy"]},
+  culture:{title:"Culture of belonging — the foundation",body:"Everything the Math Hope Academy does technically is grounded in a pedagogical culture SAC faculty have been building for years: warm demander practice, asset-based teaching, hope theory (Snyder), specifications grading, and Grading for Equity. The academy is the infrastructure. Faculty are the soul.",pills:["Warm demander philosophy","Asset-based teaching","Snyder's hope theory","Grading for Equity · Feldman","Faculty are the soul of the academy"]}
+};
+function openModal(k){
+  const c=cards[k];
+  document.getElementById('modal-title').textContent=c.title;
+  document.getElementById('modal-body').textContent=c.body;
+  document.getElementById('modal-pills').innerHTML=c.pills.map(p=>'<span class="pill">'+p+'</span>').join('');
+  document.getElementById('modal').classList.add('open');
+}
+function closeModal(e){
+  if(!e||e.target===document.getElementById('modal')||e.currentTarget.classList.contains('modal-close'))
+    document.getElementById('modal').classList.remove('open');
+}
+</script>
+</body>
+</html>
